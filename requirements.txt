@@ -1,0 +1,10 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+databricks-sql-connector>=3.0.0
+databricks-sdk>=0.18.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+scikit-learn
+mlflow
+requests
+

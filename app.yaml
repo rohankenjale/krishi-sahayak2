@@ -1,0 +1,18 @@
+# Databricks App Configuration for Krishi-Sahayak
+command: ['streamlit', 'run', 'app.py', '--server.port=8080']
+
+# App metadata
+name: krishi-sahayak
+description: AI-powered agricultural advisory system for crop recommendations
+
+# Resource configuration (optional)
+resources:
+  # Recommended for AI function calls
+  instanceProfile: SMALL  # Options: SMALL, MEDIUM, LARGE
+  
+# Environment variables (if needed)
+env:
+  - name: STREAMLIT_SERVER_HEADLESS
+    value: "true"
+  - name: STREAMLIT_SERVER_PORT
+    value: "8080"
